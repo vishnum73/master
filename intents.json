@@ -1,0 +1,1484 @@
+{
+    "data": [
+        {
+            "question": "hi",
+            "answer": "Hello! How can I help you today?"
+        },
+        {
+            "question": "hello",
+            "answer": "Hi there! Ask me something about technology."
+        },
+        {
+            "question": "hey",
+            "answer": "Hey! What would you like to know?"
+        },
+        {
+            "question": "good morning",
+            "answer": "Good morning! How can I help you?"
+        },
+        {
+            "question": "good evening",
+            "answer": "Good evening! What can I do for you?"
+        },
+        {
+            "question": "good afternoon",
+            "answer": "Good afternoon! Ask me anything about technology."
+        },
+        {
+            "question": "hello there",
+            "answer": "Hello there! How can I assist you?"
+        },
+        {
+            "question": "hi chatbot",
+            "answer": "Hi! I am ready to answer your questions."
+        },
+        {
+            "question": "hey bot",
+            "answer": "Hey! Let's talk about technology."
+        },
+        {
+            "question": "greetings",
+            "answer": "Greetings! What would you like to learn today?"
+        },
+        {
+            "question": "tell me about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "what is artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "can you explain artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "give me information about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "i want to learn about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "define artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "tell me about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "what is machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "can you explain machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "give me information about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "define machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "tell me about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "what is deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "can you explain deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "give me information about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "define deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "tell me about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "what is data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "can you explain data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "give me information about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "define data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "tell me about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "what is web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "give me information about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "define web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "tell me about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "what is cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "can you explain cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "give me information about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "define cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "what is cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "can you explain cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "give me information about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "i want to learn about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "define cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "tell me about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "what is blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "can you explain blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "give me information about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "define blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "tell me about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "can you explain internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "give me information about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "define internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "tell me about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "what is robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "can you explain robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "give me information about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "i want to learn about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "define robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "give me information about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "give me information about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "what is robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "tell me about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "what is deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "tell me about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "can you explain internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "can you explain robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "what is artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "can you explain blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "give me information about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "tell me about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "i want to learn about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "give me information about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "what is cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "what is robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "can you explain robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "tell me about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "what is robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "can you explain blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "give me information about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "give me information about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "give me information about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "can you explain cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "tell me about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "can you explain cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "what is cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "what is artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "tell me about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "what is robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "what is cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "give me information about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "can you explain cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "i want to learn about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "tell me about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "can you explain robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "give me information about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "tell me about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "can you explain blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "give me information about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "give me information about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "i want to learn about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "tell me about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "what is web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "tell me about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "can you explain deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "what is machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "what is data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "give me information about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "tell me about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "can you explain robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "what is robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "tell me about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "can you explain data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "what is data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "can you explain deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "give me information about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "tell me about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "give me information about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "can you explain internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "what is artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "tell me about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "give me information about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "tell me about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "give me information about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "give me information about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "tell me about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "tell me about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "give me information about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "what is deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "what is machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "tell me about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "can you explain cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "i want to learn about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "tell me about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "give me information about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "tell me about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "what is deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "i want to learn about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "i want to learn about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "what is web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "what is web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "give me information about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "can you explain internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "give me information about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "can you explain deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "can you explain artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "give me information about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "tell me about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "tell me about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "what is data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "tell me about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "give me information about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "give me information about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "give me information about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "give me information about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "give me information about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "what is deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "give me information about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "what is blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "what is robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "give me information about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "tell me about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "what is deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "can you explain robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "tell me about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "tell me about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "what is machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "what is cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "tell me about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "can you explain blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "what is web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "what is cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "give me information about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "can you explain cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "tell me about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "tell me about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "what is deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "what is data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "tell me about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "give me information about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "what is data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "i want to learn about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "give me information about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "tell me about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "can you explain deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "what is data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "can you explain data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "give me information about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "give me information about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "i want to learn about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "give me information about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "what is data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "tell me about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "give me information about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "tell me about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "can you explain data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "what is web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "tell me about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "can you explain artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "give me information about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "give me information about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "tell me about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "give me information about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "tell me about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "tell me about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "can you explain robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "what is data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "what is robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "give me information about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "give me information about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "tell me about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "give me information about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "give me information about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "i want to learn about artificial intelligence",
+            "answer": "Artificial intelligence is the simulation of human intelligence by machines."
+        },
+        {
+            "question": "give me information about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "tell me about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "i want to learn about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "tell me about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "give me information about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "give me information about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "tell me about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "i want to learn about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "tell me about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "give me information about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "can you explain cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "i want to learn about internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "i want to learn about cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "what is blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "give me information about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "what is cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "can you explain machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "i want to learn about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "i want to learn about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "can you explain blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "can you explain cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "give me information about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "what is blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "give me information about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "can you explain blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "can you explain cyber security",
+            "answer": "Cyber security protects systems, networks, and data from digital attacks."
+        },
+        {
+            "question": "give me information about web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "tell me about robotics",
+            "answer": "Robotics is the field of designing and building machines that can perform tasks automatically."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        },
+        {
+            "question": "what is internet of things",
+            "answer": "The Internet of Things connects physical devices so they can collect and exchange data."
+        },
+        {
+            "question": "tell me about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "give me information about machine learning",
+            "answer": "Machine learning is a branch of AI where systems learn patterns from data."
+        },
+        {
+            "question": "tell me about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "what is blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "i want to learn about cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "i want to learn about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "give me information about data science",
+            "answer": "Data science combines statistics, programming, and domain knowledge to extract insights from data."
+        },
+        {
+            "question": "give me information about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "tell me about blockchain",
+            "answer": "Blockchain is a distributed digital ledger used to record transactions securely."
+        },
+        {
+            "question": "tell me about deep learning",
+            "answer": "Deep learning is a type of machine learning that uses neural networks with many layers."
+        },
+        {
+            "question": "can you explain cloud computing",
+            "answer": "Cloud computing delivers computing services such as storage and servers over the internet."
+        },
+        {
+            "question": "can you explain web development",
+            "answer": "Web development is the process of building and maintaining websites and web applications."
+        }
+    ]
+}

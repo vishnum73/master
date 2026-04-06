@@ -1,0 +1,524 @@
+{
+  "topics": {
+    "dsa": {
+      "label": "DSA",
+      "aliases": ["dsa", "data structures", "algorithms", "data structures and algorithms"],
+      "explanation": "DSA stands for Data Structures and Algorithms. Data structures organize data efficiently, while algorithms are step-by-step procedures used to solve problems. Together, they form the foundation for writing optimized and scalable programs.",
+      "example": "If you use a hash map for Two Sum, the data structure gives fast lookup and the algorithm defines how you scan the array and check complements.",
+      "revision_points": [
+        "Pick the right data structure before optimizing the algorithm.",
+        "Time complexity and space complexity are central to DSA problem solving.",
+        "Common patterns include hashing, two pointers, sliding window, recursion, BFS, DFS, and dynamic programming.",
+        "Practice should include implementation, edge cases, and complexity analysis.",
+        "Explaining your approach clearly is as important as writing code in interviews."
+      ],
+      "practice": {
+        "easy": [
+          {
+            "title": "Two Sum",
+            "focus": "Hashing",
+            "hint": "Store values seen so far and search for the complement."
+          },
+          {
+            "title": "Valid Parentheses",
+            "focus": "Stack usage",
+            "hint": "Push opening brackets and match them with closing ones."
+          }
+        ],
+        "medium": [
+          {
+            "title": "Longest Substring Without Repeating Characters",
+            "focus": "Sliding window",
+            "hint": "Expand and shrink the window while tracking character positions."
+          },
+          {
+            "title": "Binary Tree Level Order Traversal",
+            "focus": "BFS traversal",
+            "hint": "Use a queue and process nodes level by level."
+          }
+        ],
+        "hard": [
+          {
+            "title": "Merge k Sorted Lists",
+            "focus": "Heap or divide and conquer",
+            "hint": "A min-heap helps repeatedly extract the smallest current node."
+          },
+          {
+            "title": "Longest Increasing Subsequence",
+            "focus": "Dynamic programming and binary search",
+            "hint": "There is an O(n log n) approach using a tails array."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "What does Big-O notation describe?",
+          "options": ["The exact runtime in seconds", "The upper-bound growth of an algorithm", "The amount of memory only", "The number of test cases"],
+          "answer": "B",
+          "explanation": "Big-O notation describes how running time or space grows as input size increases."
+        },
+        {
+          "question": "Which data structure is best suited for FIFO behavior?",
+          "options": ["Stack", "Queue", "Heap", "Tree"],
+          "answer": "B",
+          "explanation": "A queue follows first in, first out ordering."
+        }
+      ]
+    },
+    "arrays": {
+      "label": "Arrays",
+      "aliases": ["array", "arrays", "1d array", "subarray", "prefix sum", "two pointers"],
+      "explanation": "An array is a linear data structure that stores elements in contiguous memory locations, so each element can be accessed directly using its index. Arrays are great when you need fast random access, predictable traversal, and efficient iteration.",
+      "example": "If `arr = [4, 7, 9, 11]`, then `arr[2]` is `9`. Common array patterns include sliding window, prefix sum, hashing, and two pointers.",
+      "revision_points": [
+        "Array access by index is O(1), but insertion or deletion in the middle is usually O(n).",
+        "Sorted arrays often enable binary search or two-pointer solutions.",
+        "Prefix sums help answer range-sum queries quickly after preprocessing.",
+        "Sliding window is useful for contiguous subarray problems.",
+        "Hash maps are commonly paired with arrays to optimize lookups."
+      ],
+      "practice": {
+        "easy": [
+          {
+            "title": "Two Sum",
+            "focus": "Hash map lookup with array traversal",
+            "hint": "Store visited values and their indices so you can find the complement quickly."
+          },
+          {
+            "title": "Best Time to Buy and Sell Stock",
+            "focus": "Track running minimum",
+            "hint": "Keep the lowest price seen so far and compare it with the current price."
+          }
+        ],
+        "medium": [
+          {
+            "title": "Product of Array Except Self",
+            "focus": "Prefix and suffix products",
+            "hint": "Build left and right contributions without using division."
+          },
+          {
+            "title": "3Sum",
+            "focus": "Sorting plus two pointers",
+            "hint": "Sort first, then fix one element and search the rest with two pointers."
+          }
+        ],
+        "hard": [
+          {
+            "title": "Trapping Rain Water",
+            "focus": "Two pointers or prefix-max arrays",
+            "hint": "Water above a bar depends on the smaller of left-max and right-max."
+          },
+          {
+            "title": "First Missing Positive",
+            "focus": "Index placement and in-place marking",
+            "hint": "Try placing each positive value `x` at index `x - 1` when possible."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "What is the time complexity of accessing an element in an array by index?",
+          "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+          "answer": "A",
+          "explanation": "Arrays store items in contiguous memory, so the address of an indexed element can be computed directly."
+        },
+        {
+          "question": "Which technique is best suited for many range-sum queries on a static array?",
+          "options": ["Prefix sum", "DFS", "Union-Find", "Recursion tree"],
+          "answer": "A",
+          "explanation": "Prefix sums preprocess cumulative totals so any range sum can be answered in O(1)."
+        }
+      ]
+    },
+    "stack": {
+      "label": "Stack",
+      "aliases": ["stack", "stacks", "lifo", "push pop", "monotonic stack"],
+      "explanation": "A stack is a linear data structure that follows the LIFO rule: last in, first out. The most recently inserted item is removed first. It is commonly used in expression evaluation, recursion support, undo features, and monotonic-stack problems.",
+      "example": "If you push `10`, `20`, and `30`, then the next `pop` returns `30`. Basic operations are push, pop, peek, and isEmpty.",
+      "revision_points": [
+        "Stack follows LIFO ordering.",
+        "Push, pop, and peek are O(1) in a typical implementation.",
+        "Stacks are used for balancing parentheses, function calls, undo history, and DFS variants.",
+        "A monotonic stack helps solve next greater or smaller element problems efficiently.",
+        "Stacks can be implemented using arrays or linked lists."
+      ],
+      "practice": {
+        "easy": [
+          {
+            "title": "Valid Parentheses",
+            "focus": "Balanced symbol checking",
+            "hint": "Push opening brackets and match them while scanning closing brackets."
+          },
+          {
+            "title": "Implement Stack Using Queues",
+            "focus": "Simulation of LIFO behavior",
+            "hint": "Reorder queue elements after each push or before each pop."
+          }
+        ],
+        "medium": [
+          {
+            "title": "Daily Temperatures",
+            "focus": "Monotonic decreasing stack",
+            "hint": "Keep indices whose next warmer day has not been found yet."
+          },
+          {
+            "title": "Evaluate Reverse Polish Notation",
+            "focus": "Expression evaluation with stack",
+            "hint": "Push operands and evaluate when you see an operator."
+          }
+        ],
+        "hard": [
+          {
+            "title": "Largest Rectangle in Histogram",
+            "focus": "Monotonic increasing stack",
+            "hint": "When the height drops, compute areas using the previous taller bars."
+          },
+          {
+            "title": "Basic Calculator",
+            "focus": "Parsing plus stack state",
+            "hint": "Track current sign and save previous result context at parentheses."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Which order does a stack follow?",
+          "options": ["FIFO", "LIFO", "Priority-based", "Random order"],
+          "answer": "B",
+          "explanation": "Stack removes the most recently inserted element first, which is LIFO."
+        },
+        {
+          "question": "Which problem commonly uses a monotonic stack?",
+          "options": ["Merge sort", "Next greater element", "Breadth-first search", "Binary search tree insertion"],
+          "answer": "B",
+          "explanation": "Monotonic stacks are a standard pattern for next greater or next smaller element questions."
+        }
+      ]
+    },
+    "binary_tree": {
+      "label": "Binary Tree",
+      "aliases": ["tree", "binary tree", "trees", "bst", "binary search tree", "traversal"],
+      "explanation": "A binary tree is a hierarchical data structure in which each node has at most two children, usually called left and right. Binary trees are used to represent recursive relationships, and many algorithms rely on traversals such as preorder, inorder, postorder, and level order.",
+      "example": "In a binary search tree, every node in the left subtree is smaller than the root and every node in the right subtree is larger. Inorder traversal of a BST gives sorted output.",
+      "revision_points": [
+        "A binary tree node has at most two children.",
+        "Common traversals are preorder, inorder, postorder, and level order.",
+        "Inorder traversal of a BST produces nodes in sorted order.",
+        "Tree recursion often combines results from left and right subtrees.",
+        "Height-balanced trees help keep operations efficient."
+      ],
+      "practice": {
+        "easy": [
+          {
+            "title": "Maximum Depth of Binary Tree",
+            "focus": "Basic tree recursion",
+            "hint": "Depth is 1 plus the maximum depth of the left and right subtrees."
+          },
+          {
+            "title": "Invert Binary Tree",
+            "focus": "Recursive swapping",
+            "hint": "Swap the left and right children at each node."
+          }
+        ],
+        "medium": [
+          {
+            "title": "Binary Tree Level Order Traversal",
+            "focus": "Queue-based BFS",
+            "hint": "Process nodes level by level using a queue."
+          },
+          {
+            "title": "Validate Binary Search Tree",
+            "focus": "Range constraints",
+            "hint": "Every node must lie within a valid min-max range."
+          }
+        ],
+        "hard": [
+          {
+            "title": "Serialize and Deserialize Binary Tree",
+            "focus": "Tree encoding strategy",
+            "hint": "Choose preorder or level order and preserve null markers."
+          },
+          {
+            "title": "Binary Tree Maximum Path Sum",
+            "focus": "Postorder DP on trees",
+            "hint": "Track the best path through each node and ignore negative contributions."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Which traversal of a binary search tree returns values in sorted order?",
+          "options": ["Preorder", "Inorder", "Postorder", "Level order"],
+          "answer": "B",
+          "explanation": "Inorder traversal visits left subtree, root, then right subtree, which is sorted for a BST."
+        },
+        {
+          "question": "Which data structure is commonly used for level order traversal?",
+          "options": ["Stack", "Queue", "Heap", "Hash map"],
+          "answer": "B",
+          "explanation": "Level order traversal is a breadth-first search, and BFS uses a queue."
+        }
+      ]
+    },
+    "dbms": {
+      "label": "DBMS",
+      "aliases": ["dbms", "database", "databases", "sql", "normalization", "transaction", "acid"],
+      "explanation": "A DBMS, or Database Management System, is software used to store, retrieve, update, and manage structured data efficiently. It provides features such as concurrency control, security, transactions, indexing, and query processing.",
+      "example": "MySQL, PostgreSQL, and Oracle are DBMS examples. If a banking app transfers money between accounts, the DBMS ensures that both debit and credit happen reliably as one transaction.",
+      "revision_points": [
+        "A DBMS manages structured data and supports CRUD operations.",
+        "ACID properties improve reliability of transactions.",
+        "Normalization reduces redundancy and update anomalies.",
+        "Indexes improve read performance but add write overhead.",
+        "SQL is used to define, query, and manipulate relational data."
+      ],
+      "practice": {
+        "easy": [
+          {
+            "title": "Write SQL to fetch students with marks above 80",
+            "focus": "Basic SELECT with WHERE",
+            "hint": "Use `SELECT * FROM students WHERE marks > 80;` as the starting pattern."
+          },
+          {
+            "title": "Identify primary key candidates in a student table",
+            "focus": "Entity uniqueness",
+            "hint": "Pick a column that uniquely identifies each row."
+          }
+        ],
+        "medium": [
+          {
+            "title": "Normalize an order table to 3NF",
+            "focus": "Functional dependency analysis",
+            "hint": "Separate repeating groups and partial dependencies into new tables."
+          },
+          {
+            "title": "Design an ER model for a library system",
+            "focus": "Relationships and cardinality",
+            "hint": "Start with entities like Book, Member, IssueRecord, and Author."
+          }
+        ],
+        "hard": [
+          {
+            "title": "Explain how transaction isolation levels affect anomalies",
+            "focus": "Concurrency control",
+            "hint": "Discuss dirty reads, non-repeatable reads, and phantom reads."
+          },
+          {
+            "title": "Optimize a slow join-heavy SQL query",
+            "focus": "Indexing and execution plans",
+            "hint": "Check join columns, filter selectivity, and whether composite indexes help."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "What does the 'A' in ACID stand for?",
+          "options": ["Availability", "Atomicity", "Adaptability", "Aggregation"],
+          "answer": "B",
+          "explanation": "Atomicity means a transaction is treated as a single indivisible unit."
+        },
+        {
+          "question": "Which normalization form removes partial dependency on a composite key?",
+          "options": ["1NF", "2NF", "BCNF", "4NF"],
+          "answer": "B",
+          "explanation": "Second Normal Form removes partial dependency on part of a composite primary key."
+        }
+      ]
+    },
+    "operating_system": {
+      "label": "Operating System",
+      "aliases": ["os", "operating system", "process", "thread", "cpu scheduling", "deadlock", "memory management"],
+      "explanation": "An operating system is system software that manages hardware resources and provides services for programs. It handles process scheduling, memory management, file systems, device control, and protection.",
+      "example": "When multiple applications run together, the OS schedules CPU time, allocates memory, and isolates one process from another to keep the system stable.",
+      "revision_points": [
+        "A process is an executing program with its own memory space.",
+        "Threads are lightweight units of execution inside a process.",
+        "CPU scheduling decides which process gets CPU time next.",
+        "Deadlock occurs when processes wait indefinitely for one another's resources.",
+        "Virtual memory allows systems to use disk space as an extension of RAM."
+      ],
+      "practice": {
+        "easy": [
+          {
+            "title": "Differentiate process and thread",
+            "focus": "Core OS terminology",
+            "hint": "Compare memory sharing, overhead, and communication."
+          },
+          {
+            "title": "Explain FCFS scheduling with an example",
+            "focus": "Scheduling basics",
+            "hint": "Serve processes in the order they arrive."
+          }
+        ],
+        "medium": [
+          {
+            "title": "Solve a Round Robin scheduling problem",
+            "focus": "Waiting and turnaround time",
+            "hint": "Simulate time slices carefully using a queue."
+          },
+          {
+            "title": "Check whether a resource-allocation state is safe",
+            "focus": "Banker's algorithm",
+            "hint": "Find a process whose remaining need can be satisfied, then release its resources."
+          }
+        ],
+        "hard": [
+          {
+            "title": "Analyze deadlock prevention vs avoidance vs detection",
+            "focus": "Tradeoff reasoning",
+            "hint": "Compare flexibility, overhead, and guarantees."
+          },
+          {
+            "title": "Explain page replacement strategies",
+            "focus": "Memory management",
+            "hint": "Contrast FIFO, LRU, and Optimal based on fault behavior."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Which of the following is a lightweight unit of execution?",
+          "options": ["Thread", "Process", "File", "Semaphore"],
+          "answer": "A",
+          "explanation": "Threads are lighter than processes because they typically share the same address space."
+        },
+        {
+          "question": "What is one necessary condition for deadlock?",
+          "options": ["Preemption", "Mutual exclusion", "Infinite memory", "Stateless processes"],
+          "answer": "B",
+          "explanation": "Mutual exclusion is one of the Coffman conditions required for deadlock."
+        }
+      ]
+    },
+    "computer_networks": {
+      "label": "Computer Networks",
+      "aliases": ["cn", "computer network", "computer networks", "osi", "tcp", "ip", "networking"],
+      "explanation": "Computer networks enable devices to communicate and share data using communication protocols. Important concepts include layered architecture, addressing, routing, transport reliability, and application-level services.",
+      "example": "When you open a website, DNS resolves the domain, TCP establishes a reliable connection, and HTTP transfers the page content between client and server.",
+      "revision_points": [
+        "The OSI model separates networking functions into layers.",
+        "TCP is connection-oriented and reliable, while UDP is connectionless and faster.",
+        "IP handles addressing and packet delivery across networks.",
+        "DNS maps domain names to IP addresses.",
+        "Routers forward packets between different networks."
+      ],
+      "practice": {
+        "easy": [
+          {
+            "title": "Differentiate TCP and UDP",
+            "focus": "Transport layer basics",
+            "hint": "Compare reliability, ordering, and speed."
+          },
+          {
+            "title": "Explain OSI layers in order",
+            "focus": "Layered model recall",
+            "hint": "Remember physical to application."
+          }
+        ],
+        "medium": [
+          {
+            "title": "Explain how ARP works in a LAN",
+            "focus": "Address resolution",
+            "hint": "Map an IP address to a MAC address before frame delivery."
+          },
+          {
+            "title": "Trace what happens when visiting a website",
+            "focus": "End-to-end flow",
+            "hint": "Mention DNS, TCP handshake, TLS if applicable, and HTTP."
+          }
+        ],
+        "hard": [
+          {
+            "title": "Compare distance-vector and link-state routing",
+            "focus": "Routing algorithms",
+            "hint": "Contrast information sharing, convergence, and typical protocols."
+          },
+          {
+            "title": "Explain congestion control in TCP",
+            "focus": "Transport reliability tuning",
+            "hint": "Discuss slow start, congestion avoidance, and retransmission signals."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Which protocol is connection-oriented and reliable?",
+          "options": ["UDP", "TCP", "IP", "ARP"],
+          "answer": "B",
+          "explanation": "TCP establishes a connection and ensures ordered, reliable delivery."
+        },
+        {
+          "question": "Which layer of the OSI model is responsible for routing packets?",
+          "options": ["Transport layer", "Network layer", "Presentation layer", "Session layer"],
+          "answer": "B",
+          "explanation": "The network layer handles logical addressing and routing."
+        }
+      ]
+    },
+    "machine_learning": {
+      "label": "Machine Learning",
+      "aliases": ["ml", "machine learning", "artificial intelligence", "ai", "deep learning", "supervised learning", "neural network"],
+      "explanation": "Machine learning is a branch of AI in which systems learn patterns from data to make predictions or decisions. Depending on the setup, learning can be supervised, unsupervised, semi-supervised, or reinforcement-based.",
+      "example": "A spam classifier learns from labelled emails and predicts whether a new email is spam or not spam. A neural network is one model family used when data patterns are complex.",
+      "revision_points": [
+        "Supervised learning uses labelled data.",
+        "Unsupervised learning finds patterns without target labels.",
+        "Overfitting means the model learns training noise instead of general patterns.",
+        "Evaluation metrics depend on the problem, such as accuracy, precision, recall, or RMSE.",
+        "Feature engineering and data quality strongly affect model performance."
+      ],
+      "practice": {
+        "easy": [
+          {
+            "title": "Differentiate AI, ML, and deep learning",
+            "focus": "Concept hierarchy",
+            "hint": "AI is broader, ML is a subset of AI, and deep learning is a subset of ML."
+          },
+          {
+            "title": "Explain supervised vs unsupervised learning",
+            "focus": "Core learning paradigms",
+            "hint": "Use labelled vs unlabelled data as the main contrast."
+          }
+        ],
+        "medium": [
+          {
+            "title": "Choose evaluation metrics for an imbalanced classifier",
+            "focus": "Metric selection",
+            "hint": "Accuracy alone can be misleading when classes are imbalanced."
+          },
+          {
+            "title": "Explain bias-variance tradeoff",
+            "focus": "Model generalization",
+            "hint": "Think of underfitting vs overfitting."
+          }
+        ],
+        "hard": [
+          {
+            "title": "Design an end-to-end ML pipeline for student performance prediction",
+            "focus": "Problem framing and deployment thinking",
+            "hint": "Cover data collection, preprocessing, modeling, evaluation, and monitoring."
+          },
+          {
+            "title": "Explain backpropagation intuitively",
+            "focus": "Neural network training",
+            "hint": "Show how errors flow backward to update weights layer by layer."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Which type of learning uses labelled input-output pairs?",
+          "options": ["Unsupervised learning", "Supervised learning", "Reinforcement learning", "Transfer learning"],
+          "answer": "B",
+          "explanation": "Supervised learning trains on examples where the correct output is already known."
+        },
+        {
+          "question": "What is overfitting?",
+          "options": ["When a model performs well on training data but poorly on unseen data", "When a model is too simple to learn", "When a dataset has too few rows", "When features are normalized"],
+          "answer": "A",
+          "explanation": "Overfitting happens when the model memorizes training patterns that do not generalize."
+        }
+      ]
+    }
+  }
+}
